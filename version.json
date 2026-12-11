@@ -1,17 +1,16 @@
 {
-  "version": "1.0.7",
-  "latest_version": "1.0.7",
-  "release_date": "2026-10-27",
-  "title": "Vortex Download Manager v1.0.7",
-  "download_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/download/v1.0.7/VortexDownloader_v1.0.7_Setup.exe",
+  "version": "1.0.8",
+  "latest_version": "1.0.8",
+  "release_date": "2026-12-11",
+  "title": "Vortex Download Manager v1.0.8",
+  "download_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/download/v1.0.8/VortexDownloader_v1.0.8_Setup.exe",
   "page_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/latest",
   "changelog": [
-    "Official Microsoft Edge Addon: Seamless native messaging host authorization for approved Edge Store extension (ID: kfllnhgglehalfpfkgfdnclaffhalnnp)",
-    "One-Click Edge Installation: Dedicated in-app Edge Store button with instant registry configuration and verified profile detection",
-    "Installer Integration: Optional post-install setup checkbox to directly add the official Microsoft Edge Addon",
-    "Multi-Profile Browser Detection: Automatic discovery across default and customized profile directories in Edge and Chrome",
-    "Security & Scheme Authorization: Extension origin whitelist validation expanded for Chromium and Edge runtime schemes",
-    "Giveaway License Protection: Online hardware machine-ID binding with duplicate license rejection"
+    "Subscription & Perpetual Tiers: 30-Day Free Trial plus 1-Month (₹299 INR), 3-Month (₹599 INR), and Lifetime (₹1,299 INR) licensing",
+    "Engine Integrity & Correctness: Strict HTTP 206 Content-Range enforcement, short-segment retry, ETag/Last-Modified If-Range validation, and Cloud Boost credential stripping",
+    "Startup & Disk Optimizations: OS-autotuned TCP receive window, probe connection pool reuse, NTFS sparse preallocation, and optional post-download hashing",
+    "Queue & Recovery Reliability: Clean .vdm_download staging cleanup, Engine 2.0 metadata crash recovery, and pause/stop race protection",
+    "Razorpay Multi-Plan Fulfillment: Dynamic multi-plan checkout routing, concurrent webhook deduplication, and automatic plan key issuance"
   ],
   "mandatory": false
 }
