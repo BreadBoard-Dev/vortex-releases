@@ -1,16 +1,14 @@
 {
-  "version": "1.0.9",
-  "latest_version": "1.0.9",
-  "release_date": "2026-12-14",
-  "title": "Vortex Download Manager v1.0.9",
-  "download_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/download/v1.0.9/VortexDownloader_v1.0.9_Setup.exe",
+  "version": "1.0.10",
+  "latest_version": "1.0.10",
+  "release_date": "2026-12-17",
+  "title": "Vortex Download Manager v1.0.10",
+  "download_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/download/v1.0.10/VortexDownloader_v1.0.10_Setup.exe",
   "page_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/latest",
   "changelog": [
-    "Digital License Protection (1 User / 1 PC): Paid keys verify purchase email and hardware machine ID via vortexdm.shop/api/activate with anti-clone Registry/DB locking",
-    "Subscription & Perpetual Tiers: 30-Day Free Trial plus 1-Month (₹299 INR), 3-Month (₹599 INR), and Lifetime (₹1,299 INR) licensing",
-    "Custom Domain License Delivery: Cloudflare Worker + Brevo (licenses@vortexdm.shop) deterministic single-key issuance and branded /claim confirmation portal",
-    "Engine Integrity & Correctness: Strict HTTP 206 Content-Range enforcement, short-segment retry, ETag/Last-Modified If-Range validation, and Cloud Boost credential stripping",
-    "Queue & Recovery Reliability: Clean .vdm_download staging cleanup, Engine 2.0 metadata crash recovery, and pause/stop race protection"
+    "Engine Integrity Hardening: Added contiguous byte-range coverage check before finalization, fixed non-zero segment HTTP 200 silent cancellation, closed unconsumed pooled sockets cleanly, and added automatic origin fallback when Cloud Boost relays return HTTP errors",
+    "Media Sniffer & Manifest Parsers: Fixed extract_info abort_event NameError, storyboard filtering, exact domain matching, HLS BANDWIDTH/EXT-X-MEDIA audio parsing, DASH AdaptationSet BaseURL resolution, and filename=None return path",
+    "Local API & Native Host Security: Locked Chromium/Edge API origins to official Vortex extension IDs, restricted extension admin endpoints to local callers, fixed SSE subscriber unsubscribe leak, removed extension.pem from distribution bundles, and fixed native host pause/resume/timeout forwarding"
   ],
   "mandatory": false
 }
