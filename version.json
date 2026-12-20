@@ -1,14 +1,15 @@
 {
-  "version": "1.0.10",
-  "latest_version": "1.0.10",
-  "release_date": "2026-12-17",
-  "title": "Vortex Download Manager v1.0.10",
-  "download_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/download/v1.0.10/VortexDownloader_v1.0.10_Setup.exe",
+  "version": "1.0.11",
+  "latest_version": "1.0.11",
+  "release_date": "2026-12-20",
+  "title": "Vortex Download Manager v1.0.11",
+  "download_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/download/v1.0.11/VortexDownloader_v1.0.11_Setup.exe",
   "page_url": "https://github.com/BreadBoard-Dev/vortex-releases/releases/latest",
   "changelog": [
-    "Engine Integrity Hardening: Added contiguous byte-range coverage check before finalization, fixed non-zero segment HTTP 200 silent cancellation, closed unconsumed pooled sockets cleanly, and added automatic origin fallback when Cloud Boost relays return HTTP errors",
-    "Media Sniffer & Manifest Parsers: Fixed extract_info abort_event NameError, storyboard filtering, exact domain matching, HLS BANDWIDTH/EXT-X-MEDIA audio parsing, DASH AdaptationSet BaseURL resolution, and filename=None return path",
-    "Local API & Native Host Security: Locked Chromium/Edge API origins to official Vortex extension IDs, restricted extension admin endpoints to local callers, fixed SSE subscriber unsubscribe leak, removed extension.pem from distribution bundles, and fixed native host pause/resume/timeout forwarding"
+    "Universal Browser Media Sniffer & Manifest Panel: Rebuilt Chromium network/DOM sniffer with MIME-over-extension classification, HLS/DASH playlist capture, Referer/Origin/User-Agent preservation, per-tab session persistence, one-click cURL export, and browser fallback loop protection",
+    "Engine & Redirect Security: Scoped Cookie, Authorization, and Proxy-Authorization headers to original host/subdomains on redirects and blocked https-to-http credential downgrades across probe and workers",
+    "Local API, Native Host & Single-Instance Hardening: Added per-session Bearer API token auth, save_path confinement for extension callers, desktop single-instance lock + exclusive port bind, detached GUI startup from offline native host, and strict official extension allow-listing",
+    "UI Audit & Telemetry Accuracy: Real-baseline-only Boost measurement, unknown-size progress formatting, dynamic multi-segment visualizer slots, and stable table selection/checkstate updates"
   ],
   "mandatory": false
 }
